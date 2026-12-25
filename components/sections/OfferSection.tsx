@@ -12,7 +12,7 @@ export function OfferSection() {
         </h2>
 
         <p className="font-body text-(--color-ink) text-lg mb-10 max-w-2xl mx-auto">
-          Um dicionário completo de acordes, estruturado por um professor com 20+ anos de estrada e formação em Terapia Ocupacional.
+          Um dicionário completo de acordes, estruturado por um professor com 20+ anos de estrada e estudante de Terapia Ocupacional.
         </p>
 
         <div className="bg-(--color-parchment) border border-(--color-parchment-line) rounded-lg p-8 md:p-12 mb-10 shadow-sm relative overflow-hidden">
