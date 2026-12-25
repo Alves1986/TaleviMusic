@@ -16,6 +16,7 @@ function FaqItem({ question, answer, isOpen, onClick }: FaqItemProps) {
       <button 
         className="w-full py-6 flex justify-between items-center text-left focus:outline-none"
         onClick={onClick}
+        aria-expanded={isOpen}
       >
         <span className="font-body font-bold text-(--color-primary) text-lg pr-8">
           {question}
